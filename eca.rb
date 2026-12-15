@@ -1,25 +1,25 @@
 class Eca < Formula
   desc "Editor Code Assistant (ECA) - AI pair programming capabilities agnostic of editor"
   homepage "https://github.com/editor-code-assistant/eca"
-  version "0.179.0"
+  version "0.180.0"
 
   option "with-dynamic", "Installs the not static binary."
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/editor-code-assistant/eca/releases/download/0.179.0/eca-native-macos-aarch64.zip"
-      sha256 "185313e34f51468b9bd94b4889795394f425fe21f8ec975f9738f2221225e860"
+      url "https://github.com/editor-code-assistant/eca/releases/download/0.180.0/eca-native-macos-aarch64.zip"
+      sha256 "3ac9196477735b31f5cf5d79ac9c9038bcba8f4008b67d32a72750b65afa0e1a"
     else
-      url "https://github.com/editor-code-assistant/eca/releases/download/0.179.0/eca-native-macos-amd64.zip"
-      sha256 "4efde803c86b83b5c6e46a0d1112c9860d3551412cbbe4ad2a823ff7cbf09e7e"
+      url "https://github.com/editor-code-assistant/eca/releases/download/0.180.0/eca-native-macos-amd64.zip"
+      sha256 "bd2c99f2e0e96dc6e3ced1d6a723599f27da89e6f280c3939fd35183ae641cb2"
     end
   elsif OS.linux?
     if build.with? "dynamic"
-      url "https://github.com/editor-code-assistant/eca/releases/download/0.179.0/eca-native-linux-amd64.zip"
-      sha256 "d2198290ca1f00812f2b3db41f023b1ff97aab736d5df74905e92bbe78d9431b"
+      url "https://github.com/editor-code-assistant/eca/releases/download/0.180.0/eca-native-linux-amd64.zip"
+      sha256 "f20b0291e515d17619e33e16f1d01f05c1eac4f64f78cc7c4a26e223d92b10b6"
     else
-      url "https://github.com/editor-code-assistant/eca/releases/download/0.179.0/eca-native-static-linux-amd64.zip"
-      sha256 "923cd97e3de94b7d143ad420015314ed5fbdff94522e1eeb89336e2552ff95d0"
+      url "https://github.com/editor-code-assistant/eca/releases/download/0.180.0/eca-native-static-linux-amd64.zip"
+      sha256 "29537ab1bc0c8b2d920ed1c095154670f71067743dfa4ae7ead96d4e1d639e7c"
     end
   end
 
